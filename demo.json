@@ -1,0 +1,36 @@
+{
+    "model": "gpt-5.2-thinking",
+    "message": [
+        {
+            "type": "text",
+            "text": "这是一段普通文本说明。"
+        },
+        {
+            "type": "math",
+            "latex": "\\sum_{i=1}^n x_i",
+            "display": true
+        },
+        {
+            "type": "table",
+            "columns": [
+                "item",
+                "value"
+            ],
+            "rows": [
+                [
+                    "A",
+                    10
+                ],
+                [
+                    "B",
+                    20
+                ]
+            ]
+        },
+        {
+            "type": "canvas",
+            "name": "草稿",
+            "content": "# 标题\n\n这里是 canvas 文档内容"
+        }
+    ]
+}
